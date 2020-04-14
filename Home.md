@@ -75,14 +75,14 @@ Just press the button.
 ## Calculus made
 Considering n samples, with an sample time Ts.
 ### Speeds
-* For samples 1 and n
+* For samples **1 and n**
 
 ![Formula 2](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula2.PNG)
 
-* For samples 2 and n-1
+* For samples **2 and n-1**
 ![Formula 3](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula3.PNG)
 
-* For others samples
+* For **others samples**
 
 ![Formula 4](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula4.PNG)
 We use a filtered mean on 4 values.
@@ -101,15 +101,15 @@ No changes of _floorAltitude_.
 Not relevant
 
 ### Optical flows
-* Ventral
+* **Ventral**
 
 ![Formula 7](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula7.PNG)
 
-*Dorsal
+* **Dorsal**
 
 ![Formula 8](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula8.PNG)
 
-*Laterals
+* **Laterals**
 
 ![Formula 9](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula9.PNG)
 
