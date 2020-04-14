@@ -77,37 +77,43 @@ Considering n samples, with an sample time Ts.
 ### Speeds
 * For samples 1 and n
 
+![Formula 2](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula2.PNG)
 
 * For samples 2 and n-1
-
+![Formula 3](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula3.PNG)
 
 * For others samples
 
+![Formula 4](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula4.PNG)
 We use a filtered mean on 4 values.
 
 ### Height of the insect, from its point of view
-![Formula 5](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula5.png)
+![Formula 5](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula5.PNG)
 * **Case MH**
 
 No changes of _floorAltitude_.
 * **Case MB**
 
-![Formula 6](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula6.png)
+![Formula 6](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula6.PNG)
 
 * **Case MM**
 
 Not relevant
+
 ### Optical flows
 * Ventral
 
-![Formula 7](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula7.png)
+![Formula 7](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula7.PNG)
+
 *Dorsal
 
-![Formula 8](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula8.png)
+![Formula 8](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula8.PNG)
+
 *Laterals
 
-![Formula 9](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula9.png)
+![Formula 9](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula9.PNG)
+
 
 ### Splay angle
 We consider the insect centered. So SL = SR = S.
-![Formula 10](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula10.png)
+![Formula 10](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula10.PNG)
