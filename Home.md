@@ -46,6 +46,7 @@ For a better detection of the bee, the luminosity of the image must be high enou
 
 The scale is calculated by the _parametersRemoveDistorsion.m_ function.
 The height must be measured as show in the picture.
+
 ![Measuring the height](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/coordinates4.png)
 
 #  Trajectory Analyse
