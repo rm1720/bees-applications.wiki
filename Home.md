@@ -1,6 +1,6 @@
 Welcome to the bees-applications wiki!
 
-There are two different applications : one to detect the coordinates of the bee in each frame of the video ; and an other to calculate some parameters like the optic flow or the speed of the bee.
+There are two different applications: one to detect the coordinates of the bee in each frame of the video ; and another to calculate some parameters like the optic flow or the speed of the bee.
 
 #  Coordinates calculus
 ![Image of the application](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/coordinates1.png)
@@ -36,13 +36,13 @@ All these conditions help to automatically detect the bee, without asking the us
 
 ![Where to place the calibration pattern](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/coordinates2.png)
 
-It is recommended to take six photos of the calibration pattern put in different spots. If the mirror are visible, take care of the reflection that may involve errors in the automatic square detection.
+It is recommended to take six photos of the calibration pattern put in different spots. If the mirror is visible, take care of the reflection that may involve errors in the automatic square detection.
 
 * **Luminosity of the images**
 
 For a better detection of the bee, the luminosity of the image must be high enough to allow a clear distinction of the insect from the background.
 
-* **Scale : height of the floor**
+* **Scale: height of the floor**
 
 The scale is calculated by the _parametersRemoveDistorsion.m_ function.
 The height must be measured as show in the picture.
@@ -53,14 +53,14 @@ The height must be measured as show in the picture.
 ![Image of the application](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/analyse1.png)
 
 ## How to use it
-Again, simply open the app _guiAT.mlapp_ which is a gui application that allows you to analyse coordinates acquired thanks to the previous tool. It will calculate speeds according to horizontal and vertical axes ; ventral, dorsal and laterals optical flows ; and splay angle.
+Again, simply open the app _guiAT.mlapp_ which is a gui application that allows you to analyse coordinates acquired thanks to the previous tool. It will calculate speeds according to horizontal and vertical axes; ventral, dorsal and laterals optical flows; and splay angle.
 
 ### 1. Setting the experimental parameters
-They are given by default and will impact the results. Formulas are give at the end.
+They are given by default and will impact the results. Formulas are given at the end.
 
 ### 2. Selecting the experiments
 You can select as many experiences as you want.
-For each experience, you must choose its type: CC (without mirror) ; MB (only a bottom mirror) ; MH (only a top mirror) and MM (both mirrors).
+For each experience, you must choose its type: CC (without mirror); MB (only a bottom mirror); MH (only a top mirror) and MM (both mirrors).
 
 The location to choose must be in the format: _...\X\ExperienceType\InsectNumber_.
 Data calculated will be saved in the repository _X_ under the name _ExperienceType_InsectNumber.mat_.
@@ -122,5 +122,5 @@ Not relevant
 
 
 ### Splay angle
-We consider the insect centered. So SL = SR = S.
+We consider the insect centred. So SL = SR = S.
 ![Formula 10](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula10.PNG)
