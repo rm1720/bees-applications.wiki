@@ -74,24 +74,30 @@ Just press the button.
 
 ## Calculus made
 Considering n samples, with an sample time Ts.
+
 ### Speeds
 * For samples **1 and n**
 
 ![Formula 2](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula2.PNG)
 
 * For samples **2 and n-1**
+
 ![Formula 3](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula3.PNG)
 
 * For **others samples**
 
 ![Formula 4](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula4.PNG)
+
 We use a filtered mean on 4 values.
 
 ### Height of the insect, from its point of view
+
 ![Formula 5](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula5.PNG)
+
 * **Case MH**
 
 No changes of _floorAltitude_.
+
 * **Case MB**
 
 ![Formula 6](https://github.com/rm1720/bees-applications/blob/master/Images-wiki/formula6.PNG)
